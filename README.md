@@ -1,6 +1,6 @@
 Project Portfolio 
 
-## 👤 Author
+Author
 Name: ImanuelK
 
 This repository contains a collection of projects developed to demonstrate practical skills in software development, networking, data analysis, and mobile/web applications. Each project addresses a specific real-world problem using appropriate technologies and tools.
