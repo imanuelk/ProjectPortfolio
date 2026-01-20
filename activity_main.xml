@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@android:color/white">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Food Ordering"
+        android:textSize="30sp"
+        android:textStyle="bold|italic"
+        android:textAlignment="center"
+        android:textColor="@color/blue"
+        android:layout_marginTop="30dp"
+        android:id="@+id/title"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Search"
+        android:textSize="30sp"
+        android:textStyle="normal"
+        android:layout_marginLeft="20dp"
+        android:textColor="@color/white"
+        android:layout_below="@id/title"
+        android:layout_marginTop="20dp"
+        android:id="@+id/searchbar"
+        android:background="@drawable/border"
+
+
+
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="choose category"
+        android:textSize="30sp"
+        android:textStyle="normal"
+        android:layout_marginLeft="20dp"
+        android:textAlignment="center"
+        android:textColor="@color/blue"
+        android:layout_below="@id/searchbar"
+        android:layout_marginTop="20dp"
+        android:id="@+id/category"
+
+        />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@id/category">
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        app:cardCornerRadius="20dp"
+        android:layout_marginTop="15dp"
+        android:id="@+id/cardview1">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/blue"
+        android:padding="10dp">
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:maxHeight="100dp"
+            android:foreground="@mipmap/veganfood"
+            android:id="@+id/veganfood"
+
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vegan Menu"
+            android:textColor="@color/white"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:id="@+id/veganmenu"
+            android:layout_alignParentRight="true"
+            android:textAlignment="center"
+            android:layout_marginTop="20dp"
+
+            />
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="select"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:id="@+id/btn1"
+            android:layout_below="@id/veganmenu"
+            android:backgroundTint="#f12c19"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="190dp"
+
+    </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            app:cardCornerRadius="20dp"
+            android:layout_marginTop="15dp"
+            android:id="@+id/cardview1">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/blue"
+                android:padding="10dp">
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:maxHeight="100dp"
+                    android:foreground="@mipmap/vegetarianfood_foreground"
+                    android:id="@+id/vegetarianfood"
+
+                    />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Vegetarian "
+                    android:textColor="@color/white"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:id="@+id/vegetarianmenu"
+                    android:layout_alignParentRight="true"
+                    android:textAlignment="center"
+                    android:layout_marginTop="20dp"
+
+                    />
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="select"
+                    android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:id="@+id/btn2"
+                    android:layout_below="@id/vegetarianmenu"
+                    android:backgroundTint="#f12c19"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginLeft="190dp"
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            app:cardCornerRadius="20dp"
+            android:layout_marginTop="15dp"
+            android:id="@+id/cardview1">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/blue"
+                android:padding="10dp">
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:maxHeight="100dp"
+                    android:foreground="@mipmap/glutenfreefood"
+                    android:id="@+id/glutenfreefood"
+
+                    />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Gluten Free "
+                    android:textColor="@color/white"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:id="@+id/glutenfreemenu"
+                    android:layout_alignParentRight="true"
+                    android:textAlignment="center"
+                    android:layout_marginTop="20dp"
+
+                    />
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="select"
+                    android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:id="@+id/btn3"
+                    android:layout_below="@id/glutenfreemenu"
+                    android:backgroundTint="#f12c19"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginLeft="190dp"
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+
+
+</RelativeLayout>
